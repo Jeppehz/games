@@ -10,14 +10,14 @@
                       "id":  "vibefishing",
                       "name":  "Vibefishing",
                       "tagline":  "Cozy island fishing, alone or with up to three friends.",
-                      "version":  "1.0",
+                      "version":  "1.0.2",
                       "released":  "2026-12-27",
-                      "notes":  "",
+                      "notes":  "Welcome to Vibefishing! Gran left you a cabin, a rod and an unfinished book of fish. There\u0027s no hurry. Catch them, measure them, and let them go.\n\nNew in this version\n- The camera follows you more smoothly over hops, steps and waves.\n- The camera turns more gently by default. You can still set Camera speed in Options.\n- New Field of view slider in Options, if you like to see more of the lake at once.\n\nWhat\u0027s in the game\n- 79 kinds of fish to find. Some only bite at certain times of day.\n- Your home island and six more to discover by boat, from sunny Coral Cay to the crater of Ember Rock.\n- Islanders who could use a favor, and seven pets to befriend.\n- Better rods and reels, plus hats, glasses, vests, backpacks and bobbers to collect.\n- A cabin of your own to decorate, with a bed for skipping the night.\n- Dice, a slot machine and rock-paper-scissors for when the fish aren\u0027t biting.\n\nPlay with friends\n- Up to four players can share the lake. One person hosts and sends the others a code.\n- Everyone keeps their own journal, coins, quests and outfits.\n- Everyone needs the same version, so update before you play together.",
                       "exe":  "Vibefishing.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/vibefishing-1.0/vibefishing-1.0.zip",
-                      "size":  49091071,
-                      "sha256":  "6a88d3ea53eff9d7e6b364593a1b9ef30bb3abaae79acbd38f3e7ec75082db91",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/a66528a5efb33528ce1d5f3ba225d5b9f905328b/images/vibefishing.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/vibefishing-1.0.2/vibefishing-1.0.2.zip",
+                      "size":  49092176,
+                      "sha256":  "260b186a858cc44f9b2866f1b500aaa78d4460a2336e0916aaa657304b774905",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/5a0df260b14cd4b7315d082b2173fe623049d7d3/images/vibefishing.png"
                   }
               ]
 }
