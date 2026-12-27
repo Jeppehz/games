@@ -1,0 +1,23 @@
+{
+    "launcher":  {
+                     "version":  "1.0.0",
+                     "url":  "https://github.com/Jeppehz/games/releases/download/launcher-1.0.0/WogGamesLauncher.exe",
+                     "size":  47104,
+                     "sha256":  "5b957655786837732c5f8490370863bb07035eede42c2332fa516a85ed1a5718"
+                 },
+    "games":  [
+                  {
+                      "id":  "vibefishing",
+                      "name":  "Vibefishing",
+                      "tagline":  "Cozy island fishing, alone or with up to three friends.",
+                      "version":  "1.0",
+                      "released":  "2026-12-27",
+                      "notes":  "",
+                      "exe":  "Vibefishing.exe",
+                      "url":  "https://github.com/Jeppehz/games/releases/download/vibefishing-1.0/vibefishing-1.0.zip",
+                      "size":  49091071,
+                      "sha256":  "6a88d3ea53eff9d7e6b364593a1b9ef30bb3abaae79acbd38f3e7ec75082db91",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/a66528a5efb33528ce1d5f3ba225d5b9f905328b/images/vibefishing.png"
+                  }
+              ]
+}
