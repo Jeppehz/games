@@ -1,9 +1,9 @@
 {
     "launcher":  {
-                     "version":  "1.0.1",
-                     "url":  "https://github.com/Jeppehz/games/releases/download/launcher-1.0.1/WogGamesLauncher.exe",
-                     "size":  50688,
-                     "sha256":  "7e02d029ff9b588bc3d42e81e470c225f3a1fe68b82a38778fc2c5a5575fa263"
+                     "version":  "1.0.2",
+                     "url":  "https://github.com/Jeppehz/games/releases/download/launcher-1.0.2/WogGamesLauncher.exe",
+                     "size":  52736,
+                     "sha256":  "7363dc905ea73fc83115c45ff783adad3a1d01174b08e5c8c34ea3d9ccbbef9b"
                  },
     "games":  [
                   {
@@ -17,7 +17,7 @@
                       "url":  "https://github.com/Jeppehz/games/releases/download/vibefishing-1.0.3/vibefishing-1.0.3.zip",
                       "size":  49094124,
                       "sha256":  "2a7641313b08593a3ce2be7b99aba2e66095d8923f33126572594e8351f04030",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/df779eaec323afbb04e32b4c06d906df9a84aed5/images/vibefishing.png"
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/e0e88505da82da05b8471848dc6415cf9598e787/images/vibefishing.png"
                   }
               ]
 }
