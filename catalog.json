@@ -10,14 +10,14 @@
                       "id":  "vibefishing",
                       "name":  "Vibefishing",
                       "tagline":  "Cozy island fishing, alone or with up to three friends.",
-                      "version":  "1.0.2",
-                      "released":  "2026-12-27",
-                      "notes":  "Welcome to Vibefishing! Gran left you a cabin, a rod and an unfinished book of fish. There\u0027s no hurry. Catch them, measure them, and let them go.\n\nNew in this version\n- The camera follows you more smoothly over hops, steps and waves.\n- The camera turns more gently by default. You can still set Camera speed in Options.\n- New Field of view slider in Options, if you like to see more of the lake at once.\n\nWhat\u0027s in the game\n- 79 kinds of fish to find. Some only bite at certain times of day.\n- Your home island and six more to discover by boat, from sunny Coral Cay to the crater of Ember Rock.\n- Islanders who could use a favor, and seven pets to befriend.\n- Better rods and reels, plus hats, glasses, vests, backpacks and bobbers to collect.\n- A cabin of your own to decorate, with a bed for skipping the night.\n- Dice, a slot machine and rock-paper-scissors for when the fish aren\u0027t biting.\n\nPlay with friends\n- Up to four players can share the lake. One person hosts and sends the others a code.\n- Everyone keeps their own journal, coins, quests and outfits.\n- Everyone needs the same version, so update before you play together.",
+                      "version":  "1.0.3",
+                      "released":  "2026-12-28",
+                      "notes":  "Camera and comfort\n\n- The camera no longer turns with the boat. Steer with A and D, and look around with the mouse or right stick\n- The view no longer sways when you run, change direction or jump\n- Waves barely move the camera\n- Trees that block your view now disappear for a moment, instead of the camera jumping in close\n- Default camera speed is 30% slower\n- The view is wider, with a new Field of view slider in Options\n- Frames now match your monitor\u0027s refresh rate, to prevent screen tearing\n\nDay and night\n\n- Nights are longer: 7.5 minutes, up from about 6\n- Sunset is now 5.5 minutes, down from about 7\n- Morning and day together are now 8 minutes, down from about 9\n- A full day takes 21 minutes, down from 22\n\nWorld\n\n- Captain Dunmore\u0027s and Juniper\u0027s shops now face the dock\n- Fixed gaps in the palm tree trunks on Coral Cay",
                       "exe":  "Vibefishing.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/vibefishing-1.0.2/vibefishing-1.0.2.zip",
-                      "size":  49092176,
-                      "sha256":  "260b186a858cc44f9b2866f1b500aaa78d4460a2336e0916aaa657304b774905",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/cbb416a9c26ae0477dd8a3fd2e4a173a8e0477f5/images/vibefishing.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/vibefishing-1.0.3/vibefishing-1.0.3.zip",
+                      "size":  49094124,
+                      "sha256":  "2a7641313b08593a3ce2be7b99aba2e66095d8923f33126572594e8351f04030",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/df779eaec323afbb04e32b4c06d906df9a84aed5/images/vibefishing.png"
                   }
               ]
 }
