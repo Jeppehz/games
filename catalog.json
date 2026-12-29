@@ -1,9 +1,9 @@
 {
     "launcher":  {
-                     "version":  "1.0.2",
-                     "url":  "https://github.com/Jeppehz/games/releases/download/launcher-1.0.2/WogGamesLauncher.exe",
-                     "size":  52736,
-                     "sha256":  "7363dc905ea73fc83115c45ff783adad3a1d01174b08e5c8c34ea3d9ccbbef9b"
+                     "version":  "1.0.3",
+                     "url":  "https://github.com/Jeppehz/games/releases/download/launcher-1.0.3/WogGamesLauncher.exe",
+                     "size":  63488,
+                     "sha256":  "aab20beabdd61f406127dddff07f0c31d57fce27da08e5a0e666d8f7368aabe5"
                  },
     "games":  [
                   {
@@ -17,7 +17,7 @@
                       "url":  "https://github.com/Jeppehz/games/releases/download/vibefishing-1.0.3/vibefishing-1.0.3.zip",
                       "size":  49094124,
                       "sha256":  "2a7641313b08593a3ce2be7b99aba2e66095d8923f33126572594e8351f04030",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/e0e88505da82da05b8471848dc6415cf9598e787/images/vibefishing.png"
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/d849582a31b1b73901ccf93f1d0ef67b69b221ed/images/vibefishing.png"
                   },
                   {
                       "id":  "arena-six",
