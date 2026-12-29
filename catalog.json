@@ -18,6 +18,19 @@
                       "size":  49094124,
                       "sha256":  "2a7641313b08593a3ce2be7b99aba2e66095d8923f33126572594e8351f04030",
                       "image":  "https://raw.githubusercontent.com/Jeppehz/games/e0e88505da82da05b8471848dc6415cf9598e787/images/vibefishing.png"
+                  },
+                  {
+                      "id":  "arena-six",
+                      "name":  "Arena Six",
+                      "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
+                      "version":  "0.1.2",
+                      "released":  "2026-12-29",
+                      "notes":  "First release in the launcher\n\n- Eight champions: Razgar, Rosaniya, Keira, Annalise, Valdis, Dr. Fontaine, Anya and Munir\n- Four maps: Open, Pillars, Crossfire and Bridges\n- Three modes: 1v1 Duel, 1v1 Duel Against Bot, and 3v3 Custom with friends and bots\n- To play together, one person hosts and sends the match code. Everyone needs the same version, shown at the bottom of the main menu\n\nBalance\n\n- Valdis: Shield Throw now stuns on the way back instead of on the way out, for 1.25 seconds\n- Anya: Snare Trap also deals 3 damage a second for 3 seconds",
+                      "exe":  "ArenaSix.exe",
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.2/arena-six-0.1.2.zip",
+                      "size":  46319460,
+                      "sha256":  "d3ad53fb4a3c19fbcf89d0df3406ea0ee0092524cfdd0dbf4f3455136b09679a",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/d985550a4597cef5cddfc7e41bf9c16d183277fd/images/arena-six.png"
                   }
               ]
 }
