@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.3",
+                      "version":  "0.1.4",
                       "released":  "2026-12-29",
-                      "notes":  "Elusive Annalise and body blocking\n\nAnnalise\n\n- Vanish cooldown is now 10 seconds, down from 12\n- Vanish lasts 6 seconds, up from 4\n- New: Vanish makes her Elusive for 2 seconds. She moves 15% faster and can walk through enemies\n\nBody blocking\n\n- Enemies now block each other\u0027s path. Walk into one and you slide around them\n- Teammates and Anya\u0027s wolf don\u0027t block you\n- Dashes, blinks and lunges still go through enemies\n- A hidden Annalise never blocks enemies, so bumping into her can\u0027t give her away",
+                      "notes":  "Annalise sounds, Munir rework and Imbued Rosaniya\n\nAnnalise\n\n- New sounds for Slash, Lunge, Vanish and Deathmark\n- Coming out of stealth no longer makes a sound\n\nMunir\n\n- Sundering Swing is now Sundering Sweep. It hits in a wide cone in front of him instead of all around\n- Sundering Sweep cooldown is now 10 seconds, up from 8\n- Sundering Sweep disarms for 1.25 seconds, down from 2\n- Blocking with Riposte now makes him Unstoppable for 2 seconds instead of striking back\n- Riposte cooldown is 8 seconds if it blocks nothing, up from 5\n- Riposte cooldown now starts when the guard ends\n\nRosaniya\n\n- New: Blink makes her Imbued for 5 seconds\n- Arcane Orb now roots only while she is Imbued\n\nAnya\n\n- Armour Break now works on an enemy Anya\u0027s wolf",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.3/arena-six-0.1.3.zip",
-                      "size":  46308544,
-                      "sha256":  "01f509ee17a80824664b2f3a8a82b3b443f7af17af74cb64ab42657499595688",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/1b615c0b3489be412087a3a47d18295bb356c3b7/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.4/arena-six-0.1.4.zip",
+                      "size":  46354509,
+                      "sha256":  "e68213b154733968e83106d69af357454ee31b9ea4f75877d815a080daa8c316",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/aac5beef304f2a5b84da2fb4dc94421295fd85f1/images/arena-six.png"
                   }
               ]
 }
