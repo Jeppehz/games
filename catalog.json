@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.13",
+                      "version":  "0.1.14",
                       "released":  "2026-12-30",
-                      "notes":  "Player names and a simpler 3v3 lobby\n\nPlayer names\n\n- Type your name on the main menu. Other players see it above your health bar, in the lobby, in the corner portraits and in the stats\n- Chat and pings show a player\u0027s name with their champion, so two players on the same champion are easy to tell apart\n\nMenus\n\n- 3v3 Custom goes straight to its lobby, so you only pick your champion once\n- New \"Show FPS\" checkbox in Options, under Display. It is off by default\n- The button that closes Options now says \"Close\"\n- A wrong match code now says that there is no match with that code\n- Everyone in a match needs this version to play together",
+                      "notes":  "Name tags\n\nNames\n\n- Everyone who types a name now gets a four-digit tag, like Julian#4821. It stays the same when you change your name\n- Tags show on the main menu, in the lobby and in the stats\n- During a match, tags only show when two players have the same name\n- You now see your own name and champion instead of \"You\" in the lobby, chat, pings and your corner portrait\n- Everyone in a match needs this version to play together",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.13/arena-six-0.1.13.zip",
-                      "size":  46919302,
-                      "sha256":  "efd12f83ff112922780bfbf7a3f18c79cf3129246989d124848f6faa693c8272",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/175dc6c729f5b23fb392d7998990e7cabc616a51/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.14/arena-six-0.1.14.zip",
+                      "size":  46947249,
+                      "sha256":  "2531655139d63e26f4f20bff19dcdf151b9ce5d291bdca5829d6f7bbe549be51",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/4d43674ba248b57109339296b6af941f7170098e/images/arena-six.png"
                   }
               ]
 }
