@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.11",
+                      "version":  "0.1.12",
                       "released":  "2026-12-30",
-                      "notes":  "Wider healing for Dr. Fontaine\n\nDr. Fontaine\n\n- Siphon Field now heals you and your allies within 4.5 units, up from 3. It still drains enemies within 3 units\n- A green ray arcs from the orbiter onto everyone it heals, and his team sees a thin green ring showing how far the healing reaches\n\nMenus\n\n- Leave match is now in Options during a match (press Esc), and it takes a second click so nobody leaves by accident",
+                      "notes":  "Chat and pings\n\nChat\n\n- Press Enter to chat, and Enter again to send. Team chat is only seen by your team\n- Switch between team and all chat with Tab, the button beside the box, or by typing /team or /all. Shift+Enter opens all chat\n\nPings\n\n- Tap G to ping a spot with a blue arrow. You can change the key in Options\n- Tap G on an enemy, the orb or an enemy wolf to call for focus with a red sword\n- Hold G, drag down and let go for a yellow warning\n- Only your team sees and hears your pings, and each player can ping once every 5 seconds",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.11/arena-six-0.1.11.zip",
-                      "size":  46827297,
-                      "sha256":  "0724c8ab9194aae8e9ac9d087e1f1968c5c1d1f19a31d030a68f668e9dada5b7",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/1a010ce71d0e81ae30a4d8f8dca84bbbbe782782/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.12/arena-six-0.1.12.zip",
+                      "size":  46909659,
+                      "sha256":  "f57d812ed79bdcdce012ae740b76847eee2482e43e0a083925e490748337668e",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/764bb245472cbfc501e6c87562c34fad73f0244b/images/arena-six.png"
                   }
               ]
 }
