@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.10",
+                      "version":  "0.1.11",
                       "released":  "2026-12-30",
-                      "notes":  "Sounds for Keira and Dr. Fontaine\n\nWhat\u0027s new\n\n- Every one of Keira\u0027s skills has a new sound. With Dr. Fontaine\u0027s, all eight champions now have their own.\n- Every one of Dr. Fontaine\u0027s skills has a new sound, from his discs to Gravity Well.\n- Squall and Tranquility fade out when they are interrupted.\n- Shots from Keira and Dr. Fontaine that miss are now silent.",
+                      "notes":  "Wider healing for Dr. Fontaine\n\nDr. Fontaine\n\n- Siphon Field now heals you and your allies within 4.5 units, up from 3. It still drains enemies within 3 units\n- A green ray arcs from the orbiter onto everyone it heals, and his team sees a thin green ring showing how far the healing reaches\n\nMenus\n\n- Leave match is now in Options during a match (press Esc), and it takes a second click so nobody leaves by accident",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.10/arena-six-0.1.10.zip",
-                      "size":  46831073,
-                      "sha256":  "e49c62e1a848f7f22581b753c51478eb6222d03514e2be49fe5fe3dfb89773e3",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/ed2b37299522bae885c28e9f3a8c14ee9320fa22/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.11/arena-six-0.1.11.zip",
+                      "size":  46827297,
+                      "sha256":  "0724c8ab9194aae8e9ac9d087e1f1968c5c1d1f19a31d030a68f668e9dada5b7",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/1a010ce71d0e81ae30a4d8f8dca84bbbbe782782/images/arena-six.png"
                   }
               ]
 }
