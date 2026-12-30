@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.4",
+                      "version":  "0.1.5",
                       "released":  "2026-12-29",
-                      "notes":  "Annalise sounds, Munir rework and Imbued Rosaniya\n\nAnnalise\n\n- New sounds for Slash, Lunge, Vanish and Deathmark\n- Coming out of stealth no longer makes a sound\n\nMunir\n\n- Sundering Swing is now Sundering Sweep. It hits in a wide cone in front of him instead of all around\n- Sundering Sweep cooldown is now 10 seconds, up from 8\n- Sundering Sweep disarms for 1.25 seconds, down from 2\n- Blocking with Riposte now makes him Unstoppable for 2 seconds instead of striking back\n- Riposte cooldown is 8 seconds if it blocks nothing, up from 5\n- Riposte cooldown now starts when the guard ends\n\nRosaniya\n\n- New: Blink makes her Imbued for 5 seconds\n- Arcane Orb now roots only while she is Imbued\n\nAnya\n\n- Armour Break now works on an enemy Anya\u0027s wolf",
+                      "notes":  "Fairer traps and a weaker wolf\n\nSnare Trap\n\n- Traps now take 0.5 seconds to arm after they land. The ring is grey until then\n- Traps can no longer chain roots. After a trap\u0027s root ends, traps can\u0027t root that player again for 3 seconds\n- Traps still bleed and reveal players who can\u0027t be rooted\n\nAnya\u0027s wolf\n\n- Bites for 5 damage, down from 8\n- Bites every 2 seconds instead of every second\n- Can now be stunned, rooted and slowed\n- Annalise\u0027s Ambush hits the wolf if no enemy champion is in reach",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.4/arena-six-0.1.4.zip",
-                      "size":  46354509,
-                      "sha256":  "e68213b154733968e83106d69af357454ee31b9ea4f75877d815a080daa8c316",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/aac5beef304f2a5b84da2fb4dc94421295fd85f1/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.5/arena-six-0.1.5.zip",
+                      "size":  46339697,
+                      "sha256":  "087e0391d9e808ef9e8a52e98e17b3161e725cec0f6827dae0061040ac4a71d0",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/6df9f22a76e918ddb64c55c12c82ca8803a1b570/images/arena-six.png"
                   }
               ]
 }
