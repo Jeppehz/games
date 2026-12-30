@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.9",
+                      "version":  "0.1.10",
                       "released":  "2026-12-30",
-                      "notes":  "New health values and a new look for Rivalry\n\nHealth\n\n- Valdis: 540 to 480\n- Razgar: 445 to 440\n- Keira: 396 to 400\n- Rosaniya and Dr. Fontaine: 360 to 380\n- Annalise and Anya: 324 to 350\n- Munir stays at 420\n- Anya\u0027s wolf: 162 to 175, and it no longer depends on her health\n\nAnnalise\n\n- Deathmark deals 15% of maximum health, down from 20%\n\nMunir\n\n- Rivalry has a new look: a crystal shield around Munir, crystals circling his rival, and a hexagon under both that runs down with the time left. It replaces the \"Dueling\" text\n- New sounds for all of his skills, with a war horn for Rivalry",
+                      "notes":  "Sounds for Keira and Dr. Fontaine\n\nWhat\u0027s new\n\n- Every one of Keira\u0027s skills has a new sound. With Dr. Fontaine\u0027s, all eight champions now have their own.\n- Every one of Dr. Fontaine\u0027s skills has a new sound, from his discs to Gravity Well.\n- Squall and Tranquility fade out when they are interrupted.\n- Shots from Keira and Dr. Fontaine that miss are now silent.",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.9/arena-six-0.1.9.zip",
-                      "size":  46671452,
-                      "sha256":  "41731b6bda38a77ac09d117399b91fce39879146ab60682e8353d4b8fc6085c4",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/8fabe3a6962b0688dd82cba4183cce9874dc6d9a/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.10/arena-six-0.1.10.zip",
+                      "size":  46831073,
+                      "sha256":  "e49c62e1a848f7f22581b753c51478eb6222d03514e2be49fe5fe3dfb89773e3",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/ed2b37299522bae885c28e9f3a8c14ee9320fa22/images/arena-six.png"
                   }
               ]
 }
