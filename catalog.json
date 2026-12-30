@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.8",
-                      "released":  "2026-12-29",
-                      "notes":  "Sounds for Anya and a new look for Armour Break\n\nRazgar\n\n- Battle Rage adds 3 damage to each hit, down from 5\n- Battle Rage\u0027s 10 second cooldown now starts when it ends\n\nAnya\n\n- New sounds for her arrows, Leap and Snare Trap\n- Armour Break has its own sound, and arrows that miss are silent after the shot\n- Armour Break stacks now show as rings around the target\u0027s feet instead of text. The third stack snaps them shut and bursts",
+                      "version":  "0.1.9",
+                      "released":  "2026-12-30",
+                      "notes":  "New health values and a new look for Rivalry\n\nHealth\n\n- Valdis: 540 to 480\n- Razgar: 445 to 440\n- Keira: 396 to 400\n- Rosaniya and Dr. Fontaine: 360 to 380\n- Annalise and Anya: 324 to 350\n- Munir stays at 420\n- Anya\u0027s wolf: 162 to 175, and it no longer depends on her health\n\nAnnalise\n\n- Deathmark deals 15% of maximum health, down from 20%\n\nMunir\n\n- Rivalry has a new look: a crystal shield around Munir, crystals circling his rival, and a hexagon under both that runs down with the time left. It replaces the \"Dueling\" text\n- New sounds for all of his skills, with a war horn for Rivalry",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.8/arena-six-0.1.8.zip",
-                      "size":  46609117,
-                      "sha256":  "67036cdba5d3f22f0b0f643e8f1a7a0730c61de5bdd2bd9833a766a1328a6d73",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/9943ddecfb7f39c6d4e74af4866898eeacb3d0af/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.9/arena-six-0.1.9.zip",
+                      "size":  46671452,
+                      "sha256":  "41731b6bda38a77ac09d117399b91fce39879146ab60682e8353d4b8fc6085c4",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/8fabe3a6962b0688dd82cba4183cce9874dc6d9a/images/arena-six.png"
                   }
               ]
 }
