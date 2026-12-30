@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.6",
+                      "version":  "0.1.7",
                       "released":  "2026-12-29",
-                      "notes":  "Slower ranged attacks and new sounds\n\nRanged champions\n\n- Rosaniya, Keira, Dr. Fontaine and Anya now wait 0.5 seconds after each LMB shot before the next one\n- A white bar under your own health bar shows the wait. Only you can see it\n- RMB, Space, Q, E and R are not held up by it\n\nRosaniya\n\n- Arcane Bolt deals 7 damage, up from 6\n- Imbued now ends when an Arcane Orb lands, so one Blink can no longer give two roots\n- New sounds for her skills\n\nRazgar\n\n- New sounds for his skills",
+                      "notes":  "New sounds and options during a match\n\nSounds\n\n- New sounds for Valdis\u0027s skills, including a yell for War Shout\n- Razgar yells when he uses Battle Rage\n- Anya whistles when she calls her wolf\n- Stuns have their own sound, so you can tell them apart from silences\n\nOptions\n\n- Press Esc during a match to open Options. The match keeps going, and your champion stands still until you close it\n- Options is now a smaller window that you can drag by its title\n- Separate SFX volumes for your own champion and for other players\n\nHealth packs\n\n- A taken health pack leaves a see-through outline where it will come back",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.6/arena-six-0.1.6.zip",
-                      "size":  46467905,
-                      "sha256":  "d1800dca6e81c7a4fc622ef9e2ff7030f359e481f1e449f68480e6c8f1162231",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/4ab177c49559699c859bdfcc49688427df469c35/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.7/arena-six-0.1.7.zip",
+                      "size":  46543036,
+                      "sha256":  "d2a1a45628ada7de9e443a82afe085cdd184b8055ecabaeb295bd45afde73c13",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/a196067b5b3558b698c7f6cea190bb462cc080a5/images/arena-six.png"
                   }
               ]
 }
