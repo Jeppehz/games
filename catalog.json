@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.14",
-                      "released":  "2026-12-30",
-                      "notes":  "Name tags\n\nNames\n\n- Everyone who types a name now gets a four-digit tag, like Moonpie#2750. It stays the same when you change your name\n- Tags show on the main menu, in the lobby and in the stats\n- During a match, tags only show when two players have the same name\n- You now see your own name and champion instead of \"You\" in the lobby, chat, pings and your corner portrait\n- Everyone in a match needs this version to play together",
+                      "version":  "0.1.15",
+                      "released":  "2026-12-31",
+                      "notes":  "Steadier camera and zoom\n\nCamera\n\n- The camera no longer moves with your mouse, which could cause motion sickness. It now follows just behind your champion\n- Use the scroll wheel to zoom in and out during a match\n- Your zoom is remembered for next time and only changes your own view\n- Everyone in a match needs this version to play together",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.14/arena-six-0.1.14.zip",
-                      "size":  46947249,
-                      "sha256":  "2531655139d63e26f4f20bff19dcdf151b9ce5d291bdca5829d6f7bbe549be51",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/97fdd988866e6a182c8ae98e08119f864ca257d0/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.15/arena-six-0.1.15.zip",
+                      "size":  46938548,
+                      "sha256":  "85b7dd31d134a688ba655546262915309eb6f7e687fb8daa5f4f8da52c07b4e0",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/19a2b0c3aab5d2061eae0366d45289f7f8d58f9d/images/arena-six.png"
                   }
               ]
 }
