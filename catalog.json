@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.16",
+                      "version":  "0.1.17",
                       "released":  "2026-12-31",
-                      "notes":  "Better pings and a smoother camera\n\nPings\n\n- Pings now stay exactly on their spot while you move\n- Pings for places off your screen sit right against the border\n- The blue arrow turns to point toward a place that is off your screen\n\nChampions\n\n- Rosaniya, Keira, Dr. Fontaine and Anya no longer slow down while using LMB\n\nCamera\n\n- The camera moves smoothly while you use LMB over and over\n- Everyone in a match needs this version to play together",
+                      "notes":  "Walking out of Containment\n\nChampions\n\n- Munir and Razgar can now walk out of Dr. Fontaine\u0027s Containment while they are Unstoppable\n- If they are still inside when Unstoppable ends, the circle holds them again\n- Razgar\u0027s Unbroken no longer frees him from Containment by itself. He has to walk out in time\n- Everyone in a match needs this version to play together",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.16/arena-six-0.1.16.zip",
-                      "size":  46939687,
-                      "sha256":  "62c605030c65f7124809c3b024a14bd452c5fbc07a8e11ee00e3d9dd88bfc4d4",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/3a72af394b851e30a232c722f89a4734b5558ce2/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.17/arena-six-0.1.17.zip",
+                      "size":  46939738,
+                      "sha256":  "d898fc57336a17f4e1943e9546d68e78e4631a2ed75a2b89c41d2466318e1fc1",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/070e98632ec551f27e55f484571a0ae89e868be0/images/arena-six.png"
                   }
               ]
 }
