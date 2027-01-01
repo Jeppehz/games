@@ -10,14 +10,14 @@
                       "id":  "vibefishing",
                       "name":  "Vibefishing",
                       "tagline":  "Cozy island fishing, alone or with up to three friends.",
-                      "version":  "1.0.3",
-                      "released":  "2026-12-28",
-                      "notes":  "Camera and comfort\n\n- The camera no longer turns with the boat. Steer with A and D, and look around with the mouse or right stick\n- The view no longer sways when you run, change direction or jump\n- Waves barely move the camera\n- Trees that block your view now disappear for a moment, instead of the camera jumping in close\n- Default camera speed is 30% slower\n- The view is wider, with a new Field of view slider in Options\n- Frames now match your monitor\u0027s refresh rate, to prevent screen tearing\n\nDay and night\n\n- Nights are longer: 7.5 minutes, up from about 6\n- Sunset is now 5.5 minutes, down from about 7\n- Morning and day together are now 8 minutes, down from about 9\n- A full day takes 21 minutes, down from 22\n\nWorld\n\n- Captain Dunmore\u0027s and Juniper\u0027s shops now face the dock\n- Fixed gaps in the palm tree trunks on Coral Cay",
+                      "version":  "1.0.5",
+                      "released":  "2027-01-01",
+                      "notes":  "Controller\n\n- New Invert controller camera switch in Options. When it\u0027s on, pushing the right stick up looks down. It\u0027s off by default, and the mouse isn\u0027t affected\n\nMain menu\n\n- The button you\u0027re pointing at or have selected is now much darker, so it\u0027s easy to see which one is chosen\n\nGood to know\n\n- Everyone needs the same version to play together",
                       "exe":  "Vibefishing.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/vibefishing-1.0.3/vibefishing-1.0.3.zip",
-                      "size":  49094124,
-                      "sha256":  "2a7641313b08593a3ce2be7b99aba2e66095d8923f33126572594e8351f04030",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/d849582a31b1b73901ccf93f1d0ef67b69b221ed/images/vibefishing.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/vibefishing-1.0.5/vibefishing-1.0.5.zip",
+                      "size":  49094794,
+                      "sha256":  "6d4e2865b5d11f8d7101893e168067ffb550f461362e537752b2ecd9f2ac1b39",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/5a219e12e2513f4d4a2fbe7a206c00d7599b5fcb/images/vibefishing.png"
                   },
                   {
                       "id":  "arena-six",
