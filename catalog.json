@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.27",
+                      "version":  "0.1.28",
                       "released":  "2027-01-01",
-                      "notes":  "Anya has a new wolf, the orb works differently, and attacking slows you down less\n\nThe orb\n\n- The first orb of a round still unlocks orb abilities for whoever claims it, but the other side now gets theirs 10 seconds later\n- Every later orb heals the side that claims it for 10% of their health over 5 seconds\n\nMoving while attacking\n\n- Melee left and right clicks no longer slow you down\n- Ranged left and right clicks slow you to 70% of your speed instead of half\n\nAnya\u0027s wolf\n\n- A new animated model that runs, bites and flinches\n- When beaten, it runs away and fades\n\nLooks\n\n- Dashes, leaps, teleports and lunges have new, softer effects in each champion\u0027s color\n- Annalise now stabs with her left click, one dagger after the other\n\nCredits\n\n- \"Wolf\" by Lee Mason (poly.pizza/m/7TSeDU7o6V8), licensed under CC BY 3.0 (creativecommons.org/licenses/by/3.0), modified\n\nOnline\n\n- Everyone in a match needs this version to play together",
+                      "notes":  "Rosaniya\u0027s magic has a new look, and hits are easier on the eyes\n\nRosaniya\n\n- Blink now leaves in rising streaks of light and lands in falling ones\n- Arcane Orb is a swirling ball, so it no longer looks like her left click\n- An Imbued Arcane Orb has a green ring around it, so everyone can see that it will root\n- Hex Bolt is a slim pink dart\n\nHits\n\n- Soft, thin sparks replace the square ones everywhere in the game\n\nOnline\n\n- Everyone in a match needs this version to play together",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.27/arena-six-0.1.27.zip",
-                      "size":  49435031,
-                      "sha256":  "2896ebf58b70f4add3515cee5504c8ead8430a9d1ae1fc5d9d8ba2b18eb99723",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/96fc095fa1a763cc71b479fb6010fc1c0713a409/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.28/arena-six-0.1.28.zip",
+                      "size":  49453823,
+                      "sha256":  "a135d777028d5395d927adea5810372aa4b5e60f97af13c01f859b2487119c4a",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/79287e747e3542d08f23917b65e11ceb71cd4fb8/images/arena-six.png"
                   }
               ]
 }
