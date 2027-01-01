@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.25",
+                      "version":  "0.1.26",
                       "released":  "2027-01-01",
-                      "notes":  "New free camera\n\nCamera\n\n- Free is a new camera choice that stays still while you move\n- Move your mouse to the edge of the screen to look around the arena\n- Press V to switch between Locked and Free, or choose one in Options\n- Hold Shift to follow your champion while using the free camera\n- Both keys can be changed in Options\n- Locked is still the camera you start with\n\nOnline\n\n- Everyone in a match needs this version to play together",
+                      "notes":  "Every champion has a new animated body, and most shots have a new look\n\nChampions\n\n- All eight champions are now animated characters that run, attack and fall over, instead of cylinders\n- Razgar wears a black hood and a red mask, and Valdis carries a heavy steel hammer\n- Dr. Fontaine throws his discs by hand, and keeps the spare ones in his backpack\n- Everyone flinches a little when hit. It is only for show and never slows you down\n\nShots\n\n- Anya fires real arrows, and Valdis throws his own shield\n- Dr. Fontaine\u0027s discs and Rosaniya\u0027s Arcane Bolt, Arcane Orb and Hex Bolt have a new look\n- Speed, range and the size of what hits you are the same as before\n\nHealth bars\n\n- While someone is marked by Deathmark, the health it is about to take shows in grey on their health bar\n\nOnline\n\n- Everyone in a match needs this version to play together",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.25/arena-six-0.1.25.zip",
-                      "size":  47047857,
-                      "sha256":  "5a50691940a97fe327907195ff31835c05d51be718507a59c3d15a05ec2db526",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/213ed3a88accf9b7d09c7a749fb40c344ef530be/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.26/arena-six-0.1.26.zip",
+                      "size":  49202866,
+                      "sha256":  "555a064ad00abc0c36f5651a430ac7706fb618a5522019f68d31087d5c19e810",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/c75336cc3e1b82c291afd6b93e74a6f697cdde19/images/arena-six.png"
                   }
               ]
 }
