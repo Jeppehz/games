@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.21",
+                      "version":  "0.1.22",
                       "released":  "2026-12-31",
-                      "notes":  "A slower pace and clearer effects\n\nPace\n\n- Everyone walks 25% slower, including Anya\u0027s wolf\n- All projectiles fly 25% slower, with the same range and damage\n- Dashes, blinks and lunges keep their speed\n\nStatus effects\n\n- Soulburn now wraps its target in purple fire instead of showing \"Burning\"\n- Stunned champions have stars circling their head\n- Rooted champions have vines around their legs\n- Unstoppable champions have a golden edge\n\nRosaniya\n\n- Her RMB icon changes while she is Imbued, instead of text over her head\n- Firing Arcane Orb now uses up Imbued, even if it misses\n\nPings and health packs\n\n- Red pings are easier to land on enemy champions\n- Ping an enemy\u0027s portrait to call a focus on them, even when they are out of sight\n- The outline of a taken health pack now runs down until it is back\n- Everyone in a match needs this version to play together",
+                      "notes":  "Smoother matches\n\nFrame rate\n\n- Fixed a problem that made the game use more and more textures the longer a match went on\n- The ability bar takes less work to draw while skills are cooling down\n- Less work for the PCs of players who join a match\n- Everyone in a match needs this version to play together",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.21/arena-six-0.1.21.zip",
-                      "size":  47001427,
-                      "sha256":  "f280d2abd3a66a955934167c4ab081570f8838bd2fbcb9b7654d145eae9c0b15",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/13a5baacc8b59f306b82cf68b8f1253ebb5792c8/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.22/arena-six-0.1.22.zip",
+                      "size":  46997307,
+                      "sha256":  "e84b1eebf20331fd9817eb833ca125fd2efe51b37d5eb7f68fc61785109691fd",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/3724471e07f83e1989d08bc11fb1c89b7f746898/images/arena-six.png"
                   }
               ]
 }
