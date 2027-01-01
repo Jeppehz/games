@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.23",
+                      "version":  "0.1.25",
                       "released":  "2027-01-01",
-                      "notes":  "New effects for Keira\n\nKeira\n\n- All six abilities have new wind and rain effects\n- They are green when she is on your team and red when she is an enemy\n- Soothing Rain now falls and splashes as the heal lands\n- Windstep leaves a trail of wind along her path\n- Anyone she heals gets a short sparkle\n\nOnline\n\n- Everyone in a match needs this version to play together",
+                      "notes":  "New free camera\n\nCamera\n\n- Free is a new camera choice that stays still while you move\n- Move your mouse to the edge of the screen to look around the arena\n- Press V to switch between Locked and Free, or choose one in Options\n- Hold Shift to follow your champion while using the free camera\n- Both keys can be changed in Options\n- Locked is still the camera you start with\n\nOnline\n\n- Everyone in a match needs this version to play together",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.23/arena-six-0.1.23.zip",
-                      "size":  47061985,
-                      "sha256":  "b34ed102af5a33b90dbafff3970fc24caac0ef8524d5940ac494b7fcf9f78c96",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/ad0823ed6ca410b5f613c1351c3ac9e5f4fd14c9/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.25/arena-six-0.1.25.zip",
+                      "size":  47047857,
+                      "sha256":  "5a50691940a97fe327907195ff31835c05d51be718507a59c3d15a05ec2db526",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/213ed3a88accf9b7d09c7a749fb40c344ef530be/images/arena-six.png"
                   }
               ]
 }
