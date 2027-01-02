@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.30",
+                      "version":  "0.1.31",
                       "released":  "2027-01-01",
-                      "notes":  "Keira and Dr. Fontaine are stronger, with a second charge on one skill each\n\nKeira\n\n- Soothing Rain heals 20, up from 13\n- Windstep has 2 charges, and each takes 8 seconds to come back\n\nDr. Fontaine\n\n- Siphon Field heals and drains 2% of maximum health every half second, up from 1%\n- Siphon Field has 2 charges, and each takes 12 seconds to come back\n- Casting it again while one is out moves it and restarts its 4 seconds\n\nOnline\n\n- Everyone in a match needs this version to play together",
+                      "notes":  "A small balance update for Valdis\n\nBalance\n\n- Valdis\u0027s War Shout now silences for 2 seconds, down from 3\n\nOnline\n\n- Everyone in a match needs this version to play together",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.30/arena-six-0.1.30.zip",
-                      "size":  58861302,
-                      "sha256":  "533821502f3beb07103ea5fc56361ba3ae8fbfadaca29d1ddf80d360d9a7239d",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/50e7b86233084f6c63a101b61aa99202db6af80a/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.31/arena-six-0.1.31.zip",
+                      "size":  58861301,
+                      "sha256":  "1bc6434df40651049e0c7dda10524afe3f6a7aeaa494fd9a585f8abe574e469e",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/336c5a5ee77191f51414d99442df0efcfde83d13/images/arena-six.png"
                   }
               ]
 }
