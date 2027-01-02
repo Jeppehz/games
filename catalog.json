@@ -23,14 +23,14 @@
                       "id":  "arena-six",
                       "name":  "Arena Six",
                       "tagline":  "Fast arena fights with eight champions, 1v1 or 3v3 with friends and bots.",
-                      "version":  "0.1.29",
+                      "version":  "0.1.30",
                       "released":  "2027-01-01",
-                      "notes":  "All four arenas have been rebuilt, and each side now starts in its own spawn room\n\nArenas\n\n- New floors, walls, bushes and scenery in every arena\n- Each side starts a round in a room outside the arena\n- The gates stay open for the first 3 seconds of a round, and anyone still inside is then moved into the arena\n\nChampions\n\n- A thin see-through ring shows each side, in place of the solid circle\n- Dr. Fontaine\u0027s orbiters are now drones\n- Containment and Siphon Field have new effects\n\nOnline\n\n- Everyone in a match needs this version to play together",
+                      "notes":  "Keira and Dr. Fontaine are stronger, with a second charge on one skill each\n\nKeira\n\n- Soothing Rain heals 20, up from 13\n- Windstep has 2 charges, and each takes 8 seconds to come back\n\nDr. Fontaine\n\n- Siphon Field heals and drains 2% of maximum health every half second, up from 1%\n- Siphon Field has 2 charges, and each takes 12 seconds to come back\n- Casting it again while one is out moves it and restarts its 4 seconds\n\nOnline\n\n- Everyone in a match needs this version to play together",
                       "exe":  "ArenaSix.exe",
-                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.29/arena-six-0.1.29.zip",
-                      "size":  58864374,
-                      "sha256":  "5f9ebf788b3042fd3bb5c2def3206d77a3e50eb9771a346a8c33ea98d39ca620",
-                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/35d03361076ce2352db63a955477f515779f2a91/images/arena-six.png"
+                      "url":  "https://github.com/Jeppehz/games/releases/download/arena-six-0.1.30/arena-six-0.1.30.zip",
+                      "size":  58861302,
+                      "sha256":  "533821502f3beb07103ea5fc56361ba3ae8fbfadaca29d1ddf80d360d9a7239d",
+                      "image":  "https://raw.githubusercontent.com/Jeppehz/games/50e7b86233084f6c63a101b61aa99202db6af80a/images/arena-six.png"
                   }
               ]
 }
